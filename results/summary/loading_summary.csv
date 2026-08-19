@@ -1,0 +1,6 @@
+database,is_mock,nodes_count,nodes_elapsed_sec,nodes_per_sec,relationships_count,relationships_elapsed_sec,relationships_per_sec,total_wall_clock_sec
+cognodb,False,20000,111.0827,180.05,250000,1184.3041,211.09,1295.3868
+neo4j,True,20000,0.043,465464.84,250000,0.6097,410057.7,0.6527
+memgraph,True,20000,0.0431,464546.94,250000,0.4586,545110.87,0.5017
+falkordb,False,20000,9.5771,2088.32,250000,214.868,1163.5,224.4451
+arangodb,False,20000,0.3908,51181.85,250000,8.981,27836.65,9.3718

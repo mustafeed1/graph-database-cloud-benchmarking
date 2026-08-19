@@ -1,0 +1,7202 @@
+[
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0013,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0018,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0014,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0016,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0145,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0015,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0062,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "point_lookup",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0069,
+    "records_found": 22,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0057,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0165,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0062,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0187,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0067,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0049,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0078,
+    "records_found": 22,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0054,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0144,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0068,
+    "records_found": 27,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0081,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0054,
+    "records_found": 20,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.002,
+    "records_found": 5,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0022,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0054,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 6,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0052,
+    "records_found": 20,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_1hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0231,
+    "records_found": 108,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0343,
+    "records_found": 170,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0374,
+    "records_found": 192,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0285,
+    "records_found": 135,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0323,
+    "records_found": 148,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0203,
+    "records_found": 90,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.029,
+    "records_found": 150,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0336,
+    "records_found": 159,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0347,
+    "records_found": 167,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0227,
+    "records_found": 112,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0277,
+    "records_found": 130,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0191,
+    "records_found": 90,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0424,
+    "records_found": 210,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0316,
+    "records_found": 165,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0323,
+    "records_found": 159,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0197,
+    "records_found": 102,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0405,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0427,
+    "records_found": 218,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0356,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0341,
+    "records_found": 185,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0176,
+    "records_found": 86,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0228,
+    "records_found": 105,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0345,
+    "records_found": 158,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.019,
+    "records_found": 84,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0183,
+    "records_found": 79,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0447,
+    "records_found": 225,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.035,
+    "records_found": 172,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0478,
+    "records_found": 234,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0261,
+    "records_found": 137,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0282,
+    "records_found": 130,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0171,
+    "records_found": 85,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0364,
+    "records_found": 173,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0341,
+    "records_found": 166,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0586,
+    "records_found": 234,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0307,
+    "records_found": 133,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0259,
+    "records_found": 108,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0619,
+    "records_found": 209,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0468,
+    "records_found": 195,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0635,
+    "records_found": 188,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0432,
+    "records_found": 111,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0272,
+    "records_found": 116,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0503,
+    "records_found": 134,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0306,
+    "records_found": 133,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0647,
+    "records_found": 211,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0418,
+    "records_found": 118,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0473,
+    "records_found": 186,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0448,
+    "records_found": 207,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0286,
+    "records_found": 147,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0351,
+    "records_found": 181,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0305,
+    "records_found": 158,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0354,
+    "records_found": 176,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0253,
+    "records_found": 121,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0395,
+    "records_found": 200,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0303,
+    "records_found": 157,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0424,
+    "records_found": 183,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0527,
+    "records_found": 162,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0305,
+    "records_found": 138,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0428,
+    "records_found": 205,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0196,
+    "records_found": 90,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0572,
+    "records_found": 193,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0415,
+    "records_found": 183,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0388,
+    "records_found": 155,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0298,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0755,
+    "records_found": 235,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0402,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0391,
+    "records_found": 159,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0392,
+    "records_found": 134,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0226,
+    "records_found": 94,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0278,
+    "records_found": 124,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0364,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0319,
+    "records_found": 173,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0377,
+    "records_found": 196,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0292,
+    "records_found": 154,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0313,
+    "records_found": 162,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0405,
+    "records_found": 220,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0316,
+    "records_found": 170,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0357,
+    "records_found": 180,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.019,
+    "records_found": 105,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.04,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0221,
+    "records_found": 123,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.03,
+    "records_found": 156,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.038,
+    "records_found": 205,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0295,
+    "records_found": 149,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0568,
+    "records_found": 221,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0637,
+    "records_found": 267,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.036,
+    "records_found": 160,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0319,
+    "records_found": 165,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0288,
+    "records_found": 150,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0327,
+    "records_found": 160,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0287,
+    "records_found": 142,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0315,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0215,
+    "records_found": 119,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0241,
+    "records_found": 114,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0229,
+    "records_found": 114,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0266,
+    "records_found": 141,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0256,
+    "records_found": 129,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0387,
+    "records_found": 202,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0138,
+    "records_found": 64,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.038,
+    "records_found": 201,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_2hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0497,
+    "records_found": 249,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.4474,
+    "records_found": 1455,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.7821,
+    "records_found": 1437,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.7445,
+    "records_found": 1610,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.2638,
+    "records_found": 1168,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.6578,
+    "records_found": 2276,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.3871,
+    "records_found": 1561,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.2597,
+    "records_found": 1202,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.5444,
+    "records_found": 1657,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.4485,
+    "records_found": 1301,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.4381,
+    "records_found": 1780,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.3938,
+    "records_found": 1349,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.1607,
+    "records_found": 839,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.3716,
+    "records_found": 1555,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.4002,
+    "records_found": 1763,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.3739,
+    "records_found": 1695,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.6636,
+    "records_found": 1971,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.7124,
+    "records_found": 1586,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.6971,
+    "records_found": 1874,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.3739,
+    "records_found": 1463,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.37,
+    "records_found": 1413,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.4016,
+    "records_found": 1456,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.6353,
+    "records_found": 1896,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.6304,
+    "records_found": 2075,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.4817,
+    "records_found": 1948,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.4459,
+    "records_found": 1857,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.5047,
+    "records_found": 2125,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.4011,
+    "records_found": 1804,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.2587,
+    "records_found": 1264,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.4554,
+    "records_found": 2047,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.4368,
+    "records_found": 1920,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.1717,
+    "records_found": 926,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.5329,
+    "records_found": 2340,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.5315,
+    "records_found": 1833,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.6883,
+    "records_found": 1616,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.7717,
+    "records_found": 1929,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.5554,
+    "records_found": 1850,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.2703,
+    "records_found": 1133,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.211,
+    "records_found": 1102,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.1884,
+    "records_found": 951,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.5593,
+    "records_found": 2076,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.4806,
+    "records_found": 1359,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.7302,
+    "records_found": 2148,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.4186,
+    "records_found": 1577,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.2796,
+    "records_found": 1291,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.2356,
+    "records_found": 1120,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.2307,
+    "records_found": 1129,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.3692,
+    "records_found": 1611,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.5718,
+    "records_found": 1673,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.3205,
+    "records_found": 1375,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.3488,
+    "records_found": 1196,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.402,
+    "records_found": 1557,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.3101,
+    "records_found": 1229,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.4726,
+    "records_found": 1959,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.3928,
+    "records_found": 1721,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.1926,
+    "records_found": 928,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.3678,
+    "records_found": 1754,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.209,
+    "records_found": 1066,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.4186,
+    "records_found": 1880,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.2423,
+    "records_found": 1303,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.5659,
+    "records_found": 1996,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.3484,
+    "records_found": 1571,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.4299,
+    "records_found": 1781,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.4857,
+    "records_found": 2153,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.3906,
+    "records_found": 1885,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.3585,
+    "records_found": 1731,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.374,
+    "records_found": 1831,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.3067,
+    "records_found": 1479,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.3472,
+    "records_found": 1826,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.2134,
+    "records_found": 1096,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.6716,
+    "records_found": 2252,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.3151,
+    "records_found": 1341,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.4748,
+    "records_found": 1566,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.4912,
+    "records_found": 1486,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.6555,
+    "records_found": 1734,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.2782,
+    "records_found": 1057,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.5228,
+    "records_found": 1921,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.5225,
+    "records_found": 1686,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.4684,
+    "records_found": 1618,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.5169,
+    "records_found": 1922,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.4076,
+    "records_found": 1725,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.479,
+    "records_found": 1989,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.3351,
+    "records_found": 1478,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.2139,
+    "records_found": 1074,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.6721,
+    "records_found": 2215,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.4209,
+    "records_found": 1739,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.4616,
+    "records_found": 1495,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.4159,
+    "records_found": 1592,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.3429,
+    "records_found": 1574,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.3697,
+    "records_found": 1692,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.4395,
+    "records_found": 1949,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.4659,
+    "records_found": 2090,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.3357,
+    "records_found": 1593,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.2201,
+    "records_found": 1199,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.4096,
+    "records_found": 1904,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.2772,
+    "records_found": 1389,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.2535,
+    "records_found": 1325,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.1328,
+    "records_found": 836,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.3226,
+    "records_found": 1518,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.4273,
+    "records_found": 2097,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "traversal_3hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.302,
+    "records_found": 1602,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.8844,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 1.0115,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 1.3007,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 1.1068,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.9489,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.8613,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.9522,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 1.0645,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.9827,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.976,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.903,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.8967,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.9218,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.9349,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.9737,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 1.164,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 1.04,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.9156,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 1.2159,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 1.4208,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.9661,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.8623,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 1.151,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.9531,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.8688,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.8696,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.8617,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.8708,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.8643,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.8754,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.8712,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.8809,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.8751,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.8776,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.8847,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 1.2547,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 2.25,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 1.1142,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 1.0716,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.9335,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.8644,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.8655,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.8664,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.8634,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.8704,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.9331,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 1.066,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.9047,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.8887,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.8816,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 1.1914,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 1.979,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 1.1337,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.9584,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.9123,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.9174,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.9095,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 1.0826,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 1.0099,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 1.0426,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.9509,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 1.1397,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 1.0572,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.9581,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 1.1521,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 1.1719,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 1.7744,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 1.2539,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 1.1498,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.9345,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.9201,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 1.0186,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 1.1156,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.9472,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.9282,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 1.04,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 1.0769,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 1.1177,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.9317,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 1.0912,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 1.0114,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 1.334,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 1.4753,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 1.1798,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.9434,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.9201,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 1.1497,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.9503,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.9397,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.9316,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 1.1299,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 1.1293,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 1.1867,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.969,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 1.1253,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 1.004,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 1.1128,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 1.5567,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 1.1431,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "aggregation_degree",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 1.0294,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 1,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0052,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 2,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0738,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 3,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0592,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 4,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0548,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 5,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0565,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 6,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0367,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 7,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0367,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 8,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0514,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 9,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0214,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.051,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 11,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0563,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 12,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0167,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 13,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0701,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 14,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 15,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0555,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 16,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0558,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 17,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0583,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 18,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0265,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 19,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0032,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0393,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 21,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0226,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 22,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0356,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 23,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0323,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 24,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0256,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 25,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0362,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 26,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0297,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 27,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0554,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 28,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0204,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 29,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0563,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 31,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 32,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 33,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0349,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 34,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0334,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 35,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0234,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 36,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0383,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 37,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 38,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0269,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 39,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 41,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 42,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0292,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 43,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0464,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 44,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0303,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 45,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0327,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 46,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0411,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 47,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0246,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 48,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0392,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 49,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0305,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 51,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0242,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 52,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 53,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0304,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 54,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0257,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 55,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0392,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 56,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0271,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 57,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 58,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.036,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 59,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0441,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0422,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 61,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 62,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 63,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0361,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 64,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 65,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0392,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 66,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 67,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.023,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 68,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 69,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0355,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0453,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 71,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0375,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 72,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 73,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 74,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0266,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 75,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0564,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 76,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0897,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 77,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0496,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 78,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 79,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0357,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 81,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0438,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 82,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0278,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 83,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0567,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 84,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0393,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 85,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0293,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 86,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 87,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 88,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 89,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0322,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0341,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 91,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 92,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 93,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0338,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 94,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 95,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 96,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0274,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 97,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0688,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 98,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 99,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0279,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0386,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0799,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0464,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 15,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0528,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 17,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0753,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0624,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0462,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0539,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 14,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0533,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 22,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0379,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 24,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0625,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 25,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0028,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 11,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0574,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 12,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0403,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 13,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0574,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 27,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0714,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 18,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0507,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 26,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 19,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0676,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 21,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0323,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 16,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 23,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 28,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0308,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 29,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0021,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 31,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 32,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 33,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 34,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0516,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 35,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 36,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 37,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0444,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 38,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 39,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0492,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0365,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0522,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0226,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0336,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0496,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0333,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 51,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0398,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 52,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0523,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 53,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 54,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.035,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 55,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.059,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 56,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0358,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 57,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 58,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 59,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0289,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0342,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 61,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0254,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 62,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 63,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0359,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 64,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.055,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 65,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 66,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0426,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 67,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 68,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 69,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0409,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 71,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0519,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 72,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0368,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 73,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0206,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 74,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0355,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 75,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0437,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 76,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0237,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 77,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0922,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 78,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.078,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 79,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0584,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0024,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0591,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0791,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0414,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0348,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 91,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0362,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 92,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0448,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 93,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 94,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0628,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 95,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0548,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 96,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0965,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 97,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.1893,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 98,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0726,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 99,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0528,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0578,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 75,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.0266,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0265,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0536,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0023,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 37,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.0465,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0539,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 73,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0021,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 62,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 19,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0482,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 13,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0513,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0455,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 25,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 34,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0368,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 94,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0385,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 61,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0356,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 36,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.065,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 55,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.048,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 24,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0595,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.054,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 31,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 93,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 11,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0583,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 99,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0408,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0425,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 18,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.066,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 74,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0535,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 72,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0476,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 39,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0488,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0431,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 15,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 68,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0429,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 60,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.105,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 92,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0548,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0494,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 98,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 64,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0618,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 59,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0614,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0646,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 16,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0407,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 14,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0377,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 20,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 10,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0024,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 67,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0551,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 17,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 58,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0441,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0534,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 33,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0313,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0548,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0377,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 21,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0387,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 32,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0451,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0279,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 30,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.0433,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 29,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.0312,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 12,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0387,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0597,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0364,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 57,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0403,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 79,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0758,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 52,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0656,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 91,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0444,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0027,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 27,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 35,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 51,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0278,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 97,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0963,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 96,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0432,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0023,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 26,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 70,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.0594,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 90,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.042,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 28,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.0308,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 53,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 56,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0316,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 54,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0374,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 76,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.0478,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 38,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.0596,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 65,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.0321,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 66,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0021,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 95,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 78,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.0261,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 63,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.0706,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 71,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0647,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 23,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.0373,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0426,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 22,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 77,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.0323,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 69,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.1094,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 50,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0381,
+    "error": null
+  },
+  {
+    "database": "cognodb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 100,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0507,
+    "error": null
+  }
+]

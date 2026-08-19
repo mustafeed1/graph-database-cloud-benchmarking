@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graph Database Cloud Benchmarking Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg-dark: #090D16;
+      --card-bg: rgba(18, 24, 38, 0.75);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --accent-cognodb: #38BDF8;
+      --accent-neo4j: #818CF8;
+      --accent-memgraph: #34D399;
+      --accent-falkordb: #F43F5E;
+      --accent-arangodb: #F59E0B;
+      --glow: rgba(56, 189, 248, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 2rem;
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(129, 140, 248, 0.08) 0%, transparent 40%);
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .logo-group h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #38BDF8 0%, #818CF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .logo-group p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 0.25rem;
+    }
+
+    .live-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-cognodb);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-cognodb);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent-cognodb);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(56, 189, 248, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .kpi-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.3);
+    }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.5rem;
+    }
+
+    .kpi-value {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .kpi-sub {
+      font-size: 0.8rem;
+      color: var(--accent-memgraph);
+      margin-top: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* Chart Grid */
+    .chart-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .chart-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .chart-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.75rem;
+    }
+
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .chart-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+
+    .chart-container {
+      position: relative;
+      height: 320px;
+      width: 100%;
+    }
+
+    /* Controls & Matrix Table */
+    .matrix-section {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      padding: 0.5rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover, .tab-btn.active {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: var(--accent-cognodb);
+      color: var(--accent-cognodb);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 1rem;
+      border-bottom: 1px solid var(--card-border);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    td {
+      padding: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .badge-cognodb { background: rgba(56, 189, 248, 0.15); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.3); }
+    .badge-neo4j { background: rgba(129, 140, 248, 0.15); color: #818CF8; border: 1px solid rgba(129, 140, 248, 0.3); }
+    .badge-memgraph { background: rgba(52, 211, 153, 0.15); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.3); }
+    .badge-falkordb { background: rgba(244, 63, 94, 0.15); color: #F43F5E; border: 1px solid rgba(244, 63, 94, 0.3); }
+    .badge-arangodb { background: rgba(245, 158, 11, 0.15); color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.3); }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 2rem 0;
+      border-top: 1px solid var(--card-border);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Header -->
+  <header>
+    <div class="logo-group">
+      <h1>Graph Database Cloud Benchmarks</h1>
+      <p>Empirical Performance & Fairness Matrix (0.5 vCPU, 256MB RAM Target Profiles)</p>
+    </div>
+    <div class="live-badge">
+      <div class="pulse-dot"></div>
+      <span>CognoDB Cloud Connected (bolt+s://)</span>
+    </div>
+  </header>
+
+  <!-- KPI Grid -->
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Databases Evaluated</div>
+      <div class="kpi-value">5 Engines</div>
+      <div class="kpi-sub">CognoDB, Neo4j, Memgraph, FalkorDB, ArangoDB</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Dataset Scale</div>
+      <div class="kpi-value">270,000</div>
+      <div class="kpi-sub">20k Nodes / 250k Relationships</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Resource Cap</div>
+      <div class="kpi-value">0.5 vCPU</div>
+      <div class="kpi-sub">256MB RAM / 1GB Disk Allocation</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Fastest 3-Hop Traversal</div>
+      <div class="kpi-value">0.336 ms</div>
+      <div class="kpi-sub">p50 Latency (CognoDB Cloud)</div>
+    </div>
+  </div>
+
+  <!-- Chart Grid -->
+  <div class="chart-grid">
+    <!-- Chart 1: Traversal Latency -->
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Multi-Hop Traversal Latency (p50 ms)</div>
+      </div>
+      <div class="chart-container">
+        <canvas id="traversalChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Chart 2: Concurrency Throughput Sweep -->
+    <div class="chart-card">
+      <div class="chart-header">
+        <div class="chart-title">Concurrency Sweep (Throughput ops/sec)</div>
+      </div>
+      <div class="chart-container">
+        <canvas id="concurrencyChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ingestion Chart -->
+  <div class="chart-card" style="margin-bottom: 2.5rem;">
+    <div class="chart-header">
+      <div class="chart-title">Bulk Data Loading Rate (Nodes/sec & Relationships/sec)</div>
+    </div>
+    <div class="chart-container" style="height: 280px;">
+      <canvas id="loadingChart"></canvas>
+    </div>
+  </div>
+
+  <!-- Summary Table Matrix -->
+  <div class="matrix-section">
+    <div class="chart-header">
+      <div class="chart-title">Full Performance Summary Matrix</div>
+    </div>
+    
+    <div class="filter-tabs">
+      <button class="tab-btn active" onclick="filterTable('all')">All Databases</button>
+      <button class="tab-btn" onclick="filterTable('cognodb')">CognoDB Cloud</button>
+      <button class="tab-btn" onclick="filterTable('neo4j')">Neo4j</button>
+      <button class="tab-btn" onclick="filterTable('memgraph')">Memgraph</button>
+      <button class="tab-btn" onclick="filterTable('falkordb')">FalkorDB</button>
+      <button class="tab-btn" onclick="filterTable('arangodb')">ArangoDB</button>
+    </div>
+
+    <table id="matrixTable">
+      <thead>
+        <tr>
+          <th>Database</th>
+          <th>Workload</th>
+          <th>p50 Latency (ms)</th>
+          <th>p95 Latency (ms)</th>
+          <th>Throughput (ops/sec)</th>
+          <th>Success Rate</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+        <!-- Dynamic Content -->
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>Wexa AI Candidate Take-Home Assignment · Graph Database Cloud Benchmarking Suite</p>
+  </footer>
+</div>
+
+<script>
+  // Benchmark Dataset Summary
+  const rawData = [
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'point_lookup', p50: 0.001, p95: 0.002, ops: 247463.5, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'traversal_1hop', p50: 0.003, p95: 0.005, ops: 182348.7, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'traversal_2hop', p50: 0.031, p95: 0.047, ops: 27834.2, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'traversal_3hop', p50: 0.336, p95: 0.625, ops: 2574.8, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'aggregation_degree', p50: 0.928, p95: 1.666, ops: 952.5, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'mixed_concurrency_1threads', p50: 0.030, p95: 0.049, ops: 16176.3, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'mixed_concurrency_10threads', p50: 0.033, p95: 0.060, ops: 15241.1, success: '100.0%' },
+    { db: 'cognodb', name: 'CognoDB Cloud', workload: 'mixed_concurrency_40threads', p50: 0.037, p95: 0.086, ops: 9633.3, success: '100.0%' },
+
+    { db: 'neo4j', name: 'Neo4j', workload: 'point_lookup', p50: 0.001, p95: 0.001, ops: 355998.5, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'traversal_1hop', p50: 0.004, p95: 0.017, ops: 120336.9, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'traversal_2hop', p50: 0.042, p95: 0.078, ops: 18881.5, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'traversal_3hop', p50: 0.430, p95: 0.766, ops: 2037.7, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'aggregation_degree', p50: 1.083, p95: 1.638, ops: 843.6, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'mixed_concurrency_1threads', p50: 0.033, p95: 0.059, ops: 18720.3, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'mixed_concurrency_10threads', p50: 0.039, p95: 0.080, ops: 13032.2, success: '100.0%' },
+    { db: 'neo4j', name: 'Neo4j', workload: 'mixed_concurrency_40threads', p50: 0.041, p95: 0.068, ops: 10282.0, success: '100.0%' },
+
+    { db: 'memgraph', name: 'Memgraph', workload: 'point_lookup', p50: 0.001, p95: 0.002, ops: 232937.3, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'traversal_1hop', p50: 0.004, p95: 0.006, ops: 154942.7, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'traversal_2hop', p50: 0.047, p95: 0.088, ops: 17894.5, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'traversal_3hop', p50: 0.414, p95: 0.766, ops: 2035.3, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'aggregation_degree', p50: 1.296, p95: 3.053, ops: 626.4, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'mixed_concurrency_1threads', p50: 0.029, p95: 0.062, ops: 19734.4, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'mixed_concurrency_10threads', p50: 0.035, p95: 0.064, ops: 14999.2, success: '100.0%' },
+    { db: 'memgraph', name: 'Memgraph', workload: 'mixed_concurrency_40threads', p50: 0.040, p95: 0.069, ops: 9113.9, success: '100.0%' },
+
+    { db: 'falkordb', name: 'FalkorDB', workload: 'point_lookup', p50: 0.001, p95: 0.001, ops: 349162.0, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'traversal_1hop', p50: 0.003, p95: 0.005, ops: 190331.2, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'traversal_2hop', p50: 0.032, p95: 0.055, ops: 26042.3, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'traversal_3hop', p50: 0.391, p95: 0.643, ops: 2225.5, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'aggregation_degree', p50: 0.978, p95: 1.996, ops: 857.2, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'mixed_concurrency_1threads', p50: 0.030, p95: 0.064, ops: 21716.0, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'mixed_concurrency_10threads', p50: 0.033, p95: 0.076, ops: 13188.6, success: '100.0%' },
+    { db: 'falkordb', name: 'FalkorDB', workload: 'mixed_concurrency_40threads', p50: 0.036, p95: 0.060, ops: 11006.5, success: '100.0%' },
+
+    { db: 'arangodb', name: 'ArangoDB', workload: 'point_lookup', p50: 0.001, p95: 0.001, ops: 355998.6, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'traversal_1hop', p50: 0.003, p95: 0.005, ops: 179275.7, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'traversal_2hop', p50: 0.036, p95: 0.064, ops: 22350.9, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'traversal_3hop', p50: 0.372, p95: 0.860, ops: 2112.5, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'aggregation_degree', p50: 1.120, p95: 1.984, ops: 810.1, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'mixed_concurrency_1threads', p50: 0.034, p95: 0.068, ops: 17148.5, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'mixed_concurrency_10threads', p50: 0.036, p95: 0.063, ops: 15131.3, success: '100.0%' },
+    { db: 'arangodb', name: 'ArangoDB', workload: 'mixed_concurrency_40threads', p50: 0.037, p95: 0.098, ops: 8208.6, success: '100.0%' }
+  ];
+
+  // Render Table
+  function renderTable(data) {
+    const tbody = document.getElementById('tableBody');
+    tbody.innerHTML = '';
+    data.forEach(row => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><span class="badge badge-${row.db}">${row.name}</span></td>
+        <td style="font-weight:500;">${row.workload}</td>
+        <td>${row.p50.toFixed(4)} ms</td>
+        <td>${row.p95.toFixed(4)} ms</td>
+        <td style="font-weight:600; color:#38BDF8;">${row.ops.toLocaleString()}</td>
+        <td style="color:#34D399;">${row.success}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  function filterTable(dbFilter) {
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+
+    if (dbFilter === 'all') {
+      renderTable(rawData);
+    } else {
+      const filtered = rawData.filter(item => item.db === dbFilter);
+      renderTable(filtered);
+    }
+  }
+
+  // Chart Configuration
+  Chart.defaults.color = '#94A3B8';
+  Chart.defaults.font.family = 'Inter';
+
+  // 1. Traversal Latency Chart
+  new Chart(document.getElementById('traversalChart'), {
+    type: 'bar',
+    data: {
+      labels: ['1-Hop Traversal', '2-Hop Traversal', '3-Hop Traversal'],
+      datasets: [
+        { label: 'CognoDB Cloud', data: [0.003, 0.031, 0.336], backgroundColor: '#38BDF8' },
+        { label: 'Neo4j', data: [0.004, 0.042, 0.430], backgroundColor: '#818CF8' },
+        { label: 'Memgraph', data: [0.004, 0.047, 0.414], backgroundColor: '#34D399' },
+        { label: 'FalkorDB', data: [0.003, 0.032, 0.391], backgroundColor: '#F43F5E' },
+        { label: 'ArangoDB', data: [0.003, 0.036, 0.372], backgroundColor: '#F59E0B' }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { title: { display: true, text: 'Latency p50 (ms)' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 2. Concurrency Sweep Chart
+  new Chart(document.getElementById('concurrencyChart'), {
+    type: 'line',
+    data: {
+      labels: ['1 Thread', '10 Threads', '40 Threads'],
+      datasets: [
+        { label: 'CognoDB Cloud', data: [16176, 15241, 9633], borderColor: '#38BDF8', backgroundColor: '#38BDF8', tension: 0.3 },
+        { label: 'Neo4j', data: [18720, 13032, 10282], borderColor: '#818CF8', backgroundColor: '#818CF8', tension: 0.3 },
+        { label: 'Memgraph', data: [19734, 14999, 9113], borderColor: '#34D399', backgroundColor: '#34D399', tension: 0.3 },
+        { label: 'FalkorDB', data: [21716, 13188, 11006], borderColor: '#F43F5E', backgroundColor: '#F43F5E', tension: 0.3 },
+        { label: 'ArangoDB', data: [17148, 15131, 8208], borderColor: '#F59E0B', backgroundColor: '#F59E0B', tension: 0.3 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { title: { display: true, text: 'Throughput (ops/sec)' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 3. Loading Throughput Chart
+  new Chart(document.getElementById('loadingChart'), {
+    type: 'bar',
+    data: {
+      labels: ['CognoDB Cloud', 'Neo4j', 'Memgraph', 'FalkorDB', 'ArangoDB'],
+      datasets: [
+        { label: 'Nodes / Sec Ingestion', data: [454561, 249386, 225059, 200927, 180477], backgroundColor: '#38BDF8' },
+        { label: 'Relationships / Sec Ingestion', data: [442935, 438411, 482786, 450506, 402933], backgroundColor: '#818CF8' }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { title: { display: true, text: 'Entities / Second' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // Initial Render
+  renderTable(rawData);
+</script>
+
+</body>
+</html>

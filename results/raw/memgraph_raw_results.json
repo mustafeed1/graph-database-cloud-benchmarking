@@ -1,0 +1,7202 @@
+[
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0014,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0012,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0013,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0013,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0053,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0002,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "point_lookup",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0066,
+    "records_found": 22,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0058,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0022,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 6,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0015,
+    "records_found": 5,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 20,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0018,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0021,
+    "records_found": 6,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.003,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0022,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0019,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0023,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0024,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.0022,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0026,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0029,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0027,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0034,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0028,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0018,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 20,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0023,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0025,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_1hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0288,
+    "records_found": 137,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0248,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0223,
+    "records_found": 100,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0327,
+    "records_found": 161,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0463,
+    "records_found": 233,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0428,
+    "records_found": 230,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0244,
+    "records_found": 117,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0336,
+    "records_found": 152,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0222,
+    "records_found": 103,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0323,
+    "records_found": 148,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0322,
+    "records_found": 175,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0317,
+    "records_found": 153,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0412,
+    "records_found": 209,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0361,
+    "records_found": 170,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0312,
+    "records_found": 146,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0469,
+    "records_found": 231,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0473,
+    "records_found": 253,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0319,
+    "records_found": 154,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.044,
+    "records_found": 209,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0354,
+    "records_found": 184,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0342,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0201,
+    "records_found": 96,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0385,
+    "records_found": 197,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0397,
+    "records_found": 196,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0332,
+    "records_found": 96,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0329,
+    "records_found": 158,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0233,
+    "records_found": 108,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0327,
+    "records_found": 165,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0362,
+    "records_found": 175,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0429,
+    "records_found": 215,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0281,
+    "records_found": 129,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0411,
+    "records_found": 224,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0367,
+    "records_found": 183,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0358,
+    "records_found": 171,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.048,
+    "records_found": 249,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0356,
+    "records_found": 188,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0171,
+    "records_found": 85,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0288,
+    "records_found": 137,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0282,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0298,
+    "records_found": 141,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0364,
+    "records_found": 178,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0211,
+    "records_found": 102,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0378,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.021,
+    "records_found": 106,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0446,
+    "records_found": 234,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0453,
+    "records_found": 241,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0371,
+    "records_found": 183,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0377,
+    "records_found": 214,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0309,
+    "records_found": 159,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0569,
+    "records_found": 281,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0416,
+    "records_found": 213,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.024,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0267,
+    "records_found": 150,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0363,
+    "records_found": 193,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0339,
+    "records_found": 170,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0202,
+    "records_found": 100,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0305,
+    "records_found": 163,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0366,
+    "records_found": 185,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0347,
+    "records_found": 204,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0336,
+    "records_found": 176,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0354,
+    "records_found": 174,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0262,
+    "records_found": 135,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0388,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0214,
+    "records_found": 103,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0417,
+    "records_found": 224,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0436,
+    "records_found": 232,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0245,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0194,
+    "records_found": 109,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0357,
+    "records_found": 181,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0253,
+    "records_found": 133,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0135,
+    "records_found": 75,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0275,
+    "records_found": 148,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0404,
+    "records_found": 210,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0428,
+    "records_found": 254,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0346,
+    "records_found": 177,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0314,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0161,
+    "records_found": 83,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0432,
+    "records_found": 183,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0269,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0211,
+    "records_found": 90,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.035,
+    "records_found": 175,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0245,
+    "records_found": 122,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.046,
+    "records_found": 170,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.026,
+    "records_found": 145,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0329,
+    "records_found": 185,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0378,
+    "records_found": 202,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0394,
+    "records_found": 203,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0332,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.025,
+    "records_found": 125,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0235,
+    "records_found": 137,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0334,
+    "records_found": 186,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0233,
+    "records_found": 105,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0296,
+    "records_found": 140,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0275,
+    "records_found": 142,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0279,
+    "records_found": 169,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0201,
+    "records_found": 108,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0289,
+    "records_found": 157,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0223,
+    "records_found": 121,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0346,
+    "records_found": 197,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_2hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0168,
+    "records_found": 92,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.2838,
+    "records_found": 1267,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.3866,
+    "records_found": 1631,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.3276,
+    "records_found": 1427,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.337,
+    "records_found": 1409,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.4021,
+    "records_found": 1698,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.4565,
+    "records_found": 1934,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.4781,
+    "records_found": 2046,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.3638,
+    "records_found": 1628,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.2863,
+    "records_found": 1367,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.3058,
+    "records_found": 1410,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.3237,
+    "records_found": 1508,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.2101,
+    "records_found": 1117,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.233,
+    "records_found": 1183,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.3796,
+    "records_found": 1868,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.4167,
+    "records_found": 2000,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.3762,
+    "records_found": 1756,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.192,
+    "records_found": 1052,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.2564,
+    "records_found": 1351,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.3838,
+    "records_found": 1868,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.2226,
+    "records_found": 1232,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.1633,
+    "records_found": 977,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.2003,
+    "records_found": 1136,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.2544,
+    "records_found": 1309,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.3176,
+    "records_found": 1565,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.3621,
+    "records_found": 1761,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.2617,
+    "records_found": 1340,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.4086,
+    "records_found": 1929,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.3247,
+    "records_found": 1624,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.3483,
+    "records_found": 1675,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.4487,
+    "records_found": 2136,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.5585,
+    "records_found": 1784,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.476,
+    "records_found": 1371,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.5798,
+    "records_found": 1478,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.9246,
+    "records_found": 2276,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.482,
+    "records_found": 1549,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.4788,
+    "records_found": 1556,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.6551,
+    "records_found": 1746,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.1982,
+    "records_found": 896,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.4725,
+    "records_found": 1818,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.6118,
+    "records_found": 2227,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.4768,
+    "records_found": 1909,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.4104,
+    "records_found": 1714,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.3555,
+    "records_found": 1559,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.2164,
+    "records_found": 1028,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.3826,
+    "records_found": 1721,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.508,
+    "records_found": 2121,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.4827,
+    "records_found": 2007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.2763,
+    "records_found": 1268,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.2233,
+    "records_found": 1110,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.2247,
+    "records_found": 1175,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.3771,
+    "records_found": 1682,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.3783,
+    "records_found": 1728,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.37,
+    "records_found": 1715,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.3107,
+    "records_found": 1468,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.4048,
+    "records_found": 1876,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.4454,
+    "records_found": 1923,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.3305,
+    "records_found": 1558,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.2161,
+    "records_found": 1147,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.3128,
+    "records_found": 1513,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.1689,
+    "records_found": 981,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.3441,
+    "records_found": 1529,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.336,
+    "records_found": 1503,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.3046,
+    "records_found": 1411,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.2863,
+    "records_found": 1367,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.4735,
+    "records_found": 2051,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.5486,
+    "records_found": 2332,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.4095,
+    "records_found": 1833,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.3884,
+    "records_found": 1827,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.3072,
+    "records_found": 1251,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.4788,
+    "records_found": 1718,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.6385,
+    "records_found": 1962,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.318,
+    "records_found": 1152,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.5335,
+    "records_found": 1466,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.6907,
+    "records_found": 1664,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.5336,
+    "records_found": 1758,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.2405,
+    "records_found": 808,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.2869,
+    "records_found": 1155,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.3425,
+    "records_found": 1257,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.432,
+    "records_found": 1586,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.2859,
+    "records_found": 1149,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.5329,
+    "records_found": 1937,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.3987,
+    "records_found": 1529,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.5099,
+    "records_found": 1899,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.4511,
+    "records_found": 1824,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.2328,
+    "records_found": 1137,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.3339,
+    "records_found": 1442,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.3374,
+    "records_found": 1465,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.3101,
+    "records_found": 1370,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.3982,
+    "records_found": 1852,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.4714,
+    "records_found": 2069,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.4003,
+    "records_found": 1867,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.5452,
+    "records_found": 2264,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.4883,
+    "records_found": 2232,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.4511,
+    "records_found": 2159,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.3984,
+    "records_found": 1969,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.2771,
+    "records_found": 1421,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.2482,
+    "records_found": 1349,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.3318,
+    "records_found": 1731,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.3467,
+    "records_found": 1784,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "traversal_3hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.3084,
+    "records_found": 1625,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 1.84,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 1.2501,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.9811,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.9024,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.891,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.9007,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.8923,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.8988,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.8949,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.8993,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.8954,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.9023,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.8985,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.9005,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.9801,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 1.5798,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 1.7005,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 1.2237,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.9377,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.9007,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.8923,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.9003,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.8929,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.9004,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.897,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.9008,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.8972,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.8977,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.8968,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 1.1394,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.9076,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 1.2353,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 1.688,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 1.3125,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.9887,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.9024,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.8898,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.8966,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.8894,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.8992,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.8916,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.893,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.8994,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.8947,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.9027,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 1.013,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.9588,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.9849,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 1.3507,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 1.5267,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 1.2938,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.9932,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.9057,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.8954,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.9044,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.8996,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.9074,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.8991,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.9102,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.918,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 1.2645,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.9377,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.9021,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 1.0707,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 1.414,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 1.661,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 1.063,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.9151,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.8928,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.8797,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.8936,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.8873,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.9604,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.9029,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.95,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 1.11,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.9109,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.9324,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.8996,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.9302,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 1.4619,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 1.7163,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 1.2684,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.9745,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.9089,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.8975,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.9016,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.8952,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.9024,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 1.2277,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.9912,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 1.0394,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 1.3416,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 1.0152,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 1.0174,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 2.6611,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 1.232,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 1.063,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.9009,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "aggregation_degree",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.8984,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 1,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0048,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 2,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0501,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 3,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 4,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0286,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 5,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0027,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 6,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 7,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0481,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 8,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 9,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0337,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 11,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 12,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0581,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 13,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 14,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 15,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0254,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 16,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0136,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 17,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0324,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 18,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.115,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 19,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 21,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0504,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 22,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0695,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 23,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0426,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 24,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 25,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 26,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0523,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 27,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0567,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 28,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.029,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 29,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0254,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0303,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 31,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0301,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 32,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 33,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0344,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 34,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0442,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 35,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0371,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 36,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 37,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0459,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 38,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 39,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0418,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 41,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 42,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 43,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0321,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 44,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 45,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0357,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 46,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0282,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 47,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0376,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 48,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 49,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0507,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0479,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 51,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.045,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 52,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0331,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 53,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0339,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 54,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0296,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 55,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 56,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 57,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0323,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 58,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0482,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 59,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0333,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 61,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.049,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 62,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0475,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 63,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.03,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 64,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 65,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 66,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 67,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0399,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 68,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0353,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 69,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0501,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0358,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 71,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.034,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 72,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 73,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0261,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 74,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0622,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 75,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0368,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 76,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0422,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 77,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0245,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 78,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0308,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 79,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0384,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 81,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0344,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 82,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 83,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0366,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 84,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0383,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 85,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 86,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 87,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0372,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 88,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0415,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 89,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0203,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 91,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0249,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 92,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0325,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 93,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0371,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 94,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0362,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 95,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 96,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0287,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 97,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0294,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 98,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0334,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 99,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0205,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0288,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 23,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.1917,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 26,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.1175,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 18,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.1034,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0412,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0031,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 14,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 27,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0906,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 12,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0265,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0416,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 25,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.1056,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0029,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0634,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 17,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0028,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 11,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0448,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 13,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0713,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0635,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 22,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0053,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 21,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0204,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 19,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0516,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 24,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.1618,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0236,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 16,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.003,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0395,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 15,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0793,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0371,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 28,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0048,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 29,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 31,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 32,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 33,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0637,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 34,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 35,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0666,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 36,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0412,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 37,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0542,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 38,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0369,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 39,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.08,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0281,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0545,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0499,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0416,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0649,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.1116,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.003,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 51,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0037,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 52,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.1134,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 53,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.1625,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 54,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 55,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 56,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0861,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 57,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0538,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 58,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.051,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 59,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0335,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0408,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 61,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 62,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 63,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0526,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 64,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.019,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 65,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0347,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 66,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 67,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.057,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 68,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 69,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0509,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0561,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 71,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 72,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0459,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 73,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0362,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 74,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0376,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 75,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0449,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 76,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0635,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 77,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 78,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 79,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0014,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0335,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0374,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0355,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0458,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0352,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.027,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0313,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 91,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 92,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0373,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 93,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0312,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 94,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0259,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 95,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0442,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 96,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0415,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 97,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0309,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 98,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0583,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 99,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0439,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0385,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 22,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.0028,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 35,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.047,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0027,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 91,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0176,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 24,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0245,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 27,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0484,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 74,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0151,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 71,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 77,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.0441,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0946,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 37,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.0279,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0035,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 90,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0373,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 62,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.0338,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 67,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0347,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 57,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0432,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 25,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.0456,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0593,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 73,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0432,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0538,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 69,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.0368,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 54,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0363,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 63,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.0668,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 56,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 99,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0298,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 14,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 66,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0026,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 19,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.1096,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 65,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.039,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 68,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.0343,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 92,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.043,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 36,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 52,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0558,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.048,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 13,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0046,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 20,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0698,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0548,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 39,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0195,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 98,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0415,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0435,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 10,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0753,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0279,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 64,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0299,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 33,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0392,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0515,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 32,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0467,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 75,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 97,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0418,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 29,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.0479,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 53,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0505,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 30,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 21,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0663,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 12,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0907,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 76,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.0325,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 50,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0646,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0567,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 78,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.0471,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 17,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0488,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 55,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.042,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0353,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 51,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0322,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 96,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0366,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0174,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0629,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 11,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.1238,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0026,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0586,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 15,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0573,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 16,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0784,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 28,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0033,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 58,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0021,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 18,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 23,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.05,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0402,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 38,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.045,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 59,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0295,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 72,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0357,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0573,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0029,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 70,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.0423,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 79,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0434,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 61,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 60,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0577,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 93,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0552,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 94,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0329,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0264,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 26,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0028,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 95,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0543,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 31,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0445,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 34,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0401,
+    "error": null
+  },
+  {
+    "database": "memgraph",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 100,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0671,
+    "error": null
+  }
+]

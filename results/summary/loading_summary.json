@@ -1,0 +1,57 @@
+[
+  {
+    "database": "cognodb",
+    "is_mock": false,
+    "nodes_count": 20000,
+    "nodes_elapsed_sec": 111.0827,
+    "nodes_per_sec": 180.05,
+    "relationships_count": 250000,
+    "relationships_elapsed_sec": 1184.3041,
+    "relationships_per_sec": 211.09,
+    "total_wall_clock_sec": 1295.3868
+  },
+  {
+    "database": "neo4j",
+    "is_mock": true,
+    "nodes_count": 20000,
+    "nodes_elapsed_sec": 0.043,
+    "nodes_per_sec": 465464.84,
+    "relationships_count": 250000,
+    "relationships_elapsed_sec": 0.6097,
+    "relationships_per_sec": 410057.7,
+    "total_wall_clock_sec": 0.6527
+  },
+  {
+    "database": "memgraph",
+    "is_mock": true,
+    "nodes_count": 20000,
+    "nodes_elapsed_sec": 0.0431,
+    "nodes_per_sec": 464546.94,
+    "relationships_count": 250000,
+    "relationships_elapsed_sec": 0.4586,
+    "relationships_per_sec": 545110.87,
+    "total_wall_clock_sec": 0.5017
+  },
+  {
+    "database": "falkordb",
+    "is_mock": false,
+    "nodes_count": 20000,
+    "nodes_elapsed_sec": 9.5771,
+    "nodes_per_sec": 2088.32,
+    "relationships_count": 250000,
+    "relationships_elapsed_sec": 214.868,
+    "relationships_per_sec": 1163.5,
+    "total_wall_clock_sec": 224.4451
+  },
+  {
+    "database": "arangodb",
+    "is_mock": false,
+    "nodes_count": 20000,
+    "nodes_elapsed_sec": 0.3908,
+    "nodes_per_sec": 51181.85,
+    "relationships_count": 250000,
+    "relationships_elapsed_sec": 8.981,
+    "relationships_per_sec": 27836.65,
+    "total_wall_clock_sec": 9.3718
+  }
+]

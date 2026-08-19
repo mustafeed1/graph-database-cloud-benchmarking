@@ -1,0 +1,32 @@
+# Graph Database Cloud Benchmarking Configuration Manifest
+
+benchmark:
+  warmup_iterations: 20
+  benchmark_iterations: 100
+  query_timeout_sec: 5.0
+  concurrency_threads: [1, 10, 40]
+  mixed_ratio:
+    read: 0.7
+    write: 0.3
+
+resource_constraints:
+  vcpu_target: 0.5
+  ram_mb_target: 256
+
+databases_to_test:
+  - cognodb
+  - neo4j
+  - memgraph
+  - falkordb
+  - arangodb
+
+dataset:
+  nodes_file: "dataset/nodes.csv"
+  relationships_file: "dataset/relationships.csv"
+  num_nodes: 20000
+  num_relationships: 250000
+
+output:
+  results_dir: "results"
+  raw_dir: "results/raw"
+  summary_dir: "results/summary"

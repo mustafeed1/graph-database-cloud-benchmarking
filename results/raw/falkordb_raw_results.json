@@ -1,0 +1,7202 @@
+[
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0012,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0011,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0008,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0133,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0019,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0007,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0003,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0009,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.001,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0005,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0006,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "point_lookup",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0004,
+    "records_found": 1,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0065,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.0051,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0049,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0051,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0052,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.0053,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0058,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0091,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0053,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0054,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.0049,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0052,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0052,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.008,
+    "records_found": 21,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0049,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.0053,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.007,
+    "records_found": 19,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0061,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.0058,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0077,
+    "records_found": 22,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0055,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0055,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0046,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0046,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0036,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0044,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0057,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0037,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0041,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0033,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0054,
+    "records_found": 17,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.004,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0039,
+    "records_found": 10,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0031,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.0032,
+    "records_found": 8,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0049,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 7,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0038,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0035,
+    "records_found": 9,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.005,
+    "records_found": 15,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0059,
+    "records_found": 18,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0045,
+    "records_found": 12,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0048,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0043,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0052,
+    "records_found": 16,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0042,
+    "records_found": 11,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0046,
+    "records_found": 14,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_1hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0047,
+    "records_found": 13,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.0297,
+    "records_found": 92,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.0451,
+    "records_found": 147,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 0.0324,
+    "records_found": 106,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.0445,
+    "records_found": 151,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.036,
+    "records_found": 104,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.0415,
+    "records_found": 133,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.0419,
+    "records_found": 136,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.0517,
+    "records_found": 162,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.0455,
+    "records_found": 161,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.0409,
+    "records_found": 143,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.0365,
+    "records_found": 122,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.0497,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.045,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.0365,
+    "records_found": 126,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.0412,
+    "records_found": 130,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.0512,
+    "records_found": 161,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.0358,
+    "records_found": 111,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.0528,
+    "records_found": 173,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.0784,
+    "records_found": 252,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.0809,
+    "records_found": 272,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.051,
+    "records_found": 174,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.0556,
+    "records_found": 176,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.0408,
+    "records_found": 122,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.0376,
+    "records_found": 120,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.0555,
+    "records_found": 182,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.0378,
+    "records_found": 123,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.0466,
+    "records_found": 146,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 0.0609,
+    "records_found": 149,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.043,
+    "records_found": 130,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.0497,
+    "records_found": 165,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.0557,
+    "records_found": 189,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.0621,
+    "records_found": 189,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.0475,
+    "records_found": 141,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.0411,
+    "records_found": 131,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.0511,
+    "records_found": 127,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.1049,
+    "records_found": 228,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.0619,
+    "records_found": 143,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.0681,
+    "records_found": 167,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.0481,
+    "records_found": 117,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.0902,
+    "records_found": 224,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.0551,
+    "records_found": 121,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.098,
+    "records_found": 211,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.087,
+    "records_found": 206,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.0622,
+    "records_found": 132,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.0801,
+    "records_found": 160,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.0689,
+    "records_found": 175,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.1069,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.0435,
+    "records_found": 141,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.0609,
+    "records_found": 226,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.0215,
+    "records_found": 79,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.0533,
+    "records_found": 220,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.0553,
+    "records_found": 244,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.0506,
+    "records_found": 226,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.0688,
+    "records_found": 294,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.0434,
+    "records_found": 181,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.0454,
+    "records_found": 210,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.0459,
+    "records_found": 210,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.0408,
+    "records_found": 120,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.0345,
+    "records_found": 157,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 0.0395,
+    "records_found": 189,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.0387,
+    "records_found": 132,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 0.0313,
+    "records_found": 149,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.0447,
+    "records_found": 161,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.0498,
+    "records_found": 236,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.0426,
+    "records_found": 196,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.0337,
+    "records_found": 142,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.0433,
+    "records_found": 175,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.0496,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.0364,
+    "records_found": 165,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.0373,
+    "records_found": 171,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.0433,
+    "records_found": 198,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.0506,
+    "records_found": 176,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.0346,
+    "records_found": 166,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.029,
+    "records_found": 138,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.0525,
+    "records_found": 166,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.0552,
+    "records_found": 233,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.0267,
+    "records_found": 87,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.0284,
+    "records_found": 116,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.0242,
+    "records_found": 101,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.0644,
+    "records_found": 147,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.064,
+    "records_found": 180,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.0378,
+    "records_found": 136,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.0489,
+    "records_found": 148,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 0.0347,
+    "records_found": 126,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.0281,
+    "records_found": 130,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.0447,
+    "records_found": 203,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.0405,
+    "records_found": 195,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.0483,
+    "records_found": 256,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.0416,
+    "records_found": 212,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.0295,
+    "records_found": 158,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.0329,
+    "records_found": 176,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.0268,
+    "records_found": 145,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.0389,
+    "records_found": 207,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.0132,
+    "records_found": 62,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.0298,
+    "records_found": 158,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.0491,
+    "records_found": 262,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.0383,
+    "records_found": 202,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.0308,
+    "records_found": 164,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.0381,
+    "records_found": 204,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_2hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.0341,
+    "records_found": 180,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 0.7307,
+    "records_found": 2260,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 0.7196,
+    "records_found": 1649,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 1.1464,
+    "records_found": 2434,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 0.6707,
+    "records_found": 2176,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 0.198,
+    "records_found": 942,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 0.8344,
+    "records_found": 2013,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 0.7425,
+    "records_found": 2002,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 0.5795,
+    "records_found": 1654,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 0.5888,
+    "records_found": 1683,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 0.7771,
+    "records_found": 1950,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 0.7195,
+    "records_found": 1656,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 0.5003,
+    "records_found": 1556,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 0.484,
+    "records_found": 1635,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 0.6048,
+    "records_found": 1879,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 0.5656,
+    "records_found": 1752,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 0.5012,
+    "records_found": 1700,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 0.6097,
+    "records_found": 1956,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 0.4012,
+    "records_found": 1365,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 0.6347,
+    "records_found": 2005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.5643,
+    "records_found": 1937,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 0.4338,
+    "records_found": 1548,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 0.578,
+    "records_found": 1861,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 0.4831,
+    "records_found": 1547,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 0.6205,
+    "records_found": 1884,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 0.4321,
+    "records_found": 1281,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 0.6695,
+    "records_found": 1923,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 0.7678,
+    "records_found": 1737,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 1.0531,
+    "records_found": 1712,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 0.447,
+    "records_found": 1018,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 0.7567,
+    "records_found": 1903,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 0.7915,
+    "records_found": 2032,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 0.7312,
+    "records_found": 2061,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 0.3082,
+    "records_found": 1072,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 0.5806,
+    "records_found": 1785,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 0.7372,
+    "records_found": 1447,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 0.4944,
+    "records_found": 1494,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 0.5678,
+    "records_found": 1818,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 0.4807,
+    "records_found": 1507,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 0.2457,
+    "records_found": 913,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 0.5205,
+    "records_found": 1642,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 0.3428,
+    "records_found": 1124,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 0.6032,
+    "records_found": 1755,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 0.3599,
+    "records_found": 1217,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 0.4628,
+    "records_found": 1468,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 0.4471,
+    "records_found": 1443,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 0.4702,
+    "records_found": 1492,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 0.4756,
+    "records_found": 1566,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 0.4477,
+    "records_found": 1473,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 0.4539,
+    "records_found": 1538,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 0.3283,
+    "records_found": 1216,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 0.6308,
+    "records_found": 2107,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 0.2084,
+    "records_found": 829,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 0.4074,
+    "records_found": 1414,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 0.5816,
+    "records_found": 2065,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 0.5063,
+    "records_found": 1789,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 0.5037,
+    "records_found": 1689,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.3233,
+    "records_found": 767,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 0.8637,
+    "records_found": 1771,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 0.7347,
+    "records_found": 1680,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 1.1045,
+    "records_found": 2221,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 0.6142,
+    "records_found": 1703,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 1.0466,
+    "records_found": 2344,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 0.6457,
+    "records_found": 1976,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 0.5102,
+    "records_found": 1572,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 0.5763,
+    "records_found": 1787,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 0.5455,
+    "records_found": 1764,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 0.5026,
+    "records_found": 1642,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 0.4037,
+    "records_found": 1348,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 0.4408,
+    "records_found": 1402,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 0.4953,
+    "records_found": 1654,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 0.6284,
+    "records_found": 2022,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 0.7165,
+    "records_found": 2264,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 0.6123,
+    "records_found": 1948,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 0.6144,
+    "records_found": 1912,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 0.4588,
+    "records_found": 1501,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 0.634,
+    "records_found": 2264,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 0.63,
+    "records_found": 2010,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 0.4507,
+    "records_found": 1508,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 0.7878,
+    "records_found": 2293,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 0.3075,
+    "records_found": 1105,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 0.5688,
+    "records_found": 1377,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 0.7566,
+    "records_found": 1526,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 0.5907,
+    "records_found": 1495,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 1.142,
+    "records_found": 1772,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 0.7435,
+    "records_found": 1703,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 0.5717,
+    "records_found": 1500,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 0.5731,
+    "records_found": 1724,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 0.6349,
+    "records_found": 1583,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 0.7231,
+    "records_found": 1709,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 0.7674,
+    "records_found": 2033,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 0.4175,
+    "records_found": 1261,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 0.6062,
+    "records_found": 1626,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 0.2529,
+    "records_found": 902,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 0.4535,
+    "records_found": 1486,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 0.3068,
+    "records_found": 1027,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 0.2714,
+    "records_found": 965,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 0.4781,
+    "records_found": 1500,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 0.4927,
+    "records_found": 1545,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 0.6666,
+    "records_found": 1922,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "traversal_3hop",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 0.4586,
+    "records_found": 1448,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 1,
+    "success": true,
+    "latency_ms": 1.973,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 2,
+    "success": true,
+    "latency_ms": 2.0394,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 3,
+    "success": true,
+    "latency_ms": 2.7772,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 4,
+    "success": true,
+    "latency_ms": 2.5551,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 5,
+    "success": true,
+    "latency_ms": 2.2288,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 6,
+    "success": true,
+    "latency_ms": 2.1166,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 7,
+    "success": true,
+    "latency_ms": 1.7409,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 8,
+    "success": true,
+    "latency_ms": 1.9915,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 9,
+    "success": true,
+    "latency_ms": 2.362,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 10,
+    "success": true,
+    "latency_ms": 2.8292,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 11,
+    "success": true,
+    "latency_ms": 2.4485,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 12,
+    "success": true,
+    "latency_ms": 2.052,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 13,
+    "success": true,
+    "latency_ms": 1.9063,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 14,
+    "success": true,
+    "latency_ms": 2.1394,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 15,
+    "success": true,
+    "latency_ms": 2.0854,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 16,
+    "success": true,
+    "latency_ms": 1.9066,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 17,
+    "success": true,
+    "latency_ms": 2.236,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 18,
+    "success": true,
+    "latency_ms": 2.6258,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 19,
+    "success": true,
+    "latency_ms": 1.9022,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 20,
+    "success": true,
+    "latency_ms": 0.9303,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 21,
+    "success": true,
+    "latency_ms": 3.2109,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 22,
+    "success": true,
+    "latency_ms": 3.0869,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 23,
+    "success": true,
+    "latency_ms": 4.0385,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 24,
+    "success": true,
+    "latency_ms": 4.0646,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 25,
+    "success": true,
+    "latency_ms": 3.2348,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 26,
+    "success": true,
+    "latency_ms": 3.3332,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 27,
+    "success": true,
+    "latency_ms": 2.3601,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 28,
+    "success": true,
+    "latency_ms": 3.1986,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 29,
+    "success": true,
+    "latency_ms": 2.9011,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 30,
+    "success": true,
+    "latency_ms": 2.6652,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 31,
+    "success": true,
+    "latency_ms": 3.1462,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 32,
+    "success": true,
+    "latency_ms": 1.8452,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 33,
+    "success": true,
+    "latency_ms": 2.0085,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 34,
+    "success": true,
+    "latency_ms": 2.5947,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 35,
+    "success": true,
+    "latency_ms": 2.9923,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 36,
+    "success": true,
+    "latency_ms": 2.4305,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 37,
+    "success": true,
+    "latency_ms": 1.9598,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 38,
+    "success": true,
+    "latency_ms": 2.348,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 39,
+    "success": true,
+    "latency_ms": 2.1719,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 40,
+    "success": true,
+    "latency_ms": 1.6288,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 41,
+    "success": true,
+    "latency_ms": 2.0968,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 42,
+    "success": true,
+    "latency_ms": 2.9689,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 43,
+    "success": true,
+    "latency_ms": 2.6387,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 44,
+    "success": true,
+    "latency_ms": 2.5421,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 45,
+    "success": true,
+    "latency_ms": 2.6329,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 46,
+    "success": true,
+    "latency_ms": 2.2686,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 47,
+    "success": true,
+    "latency_ms": 1.357,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 48,
+    "success": true,
+    "latency_ms": 1.7781,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 49,
+    "success": true,
+    "latency_ms": 1.7159,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 50,
+    "success": true,
+    "latency_ms": 2.9165,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 51,
+    "success": true,
+    "latency_ms": 2.2032,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 52,
+    "success": true,
+    "latency_ms": 2.5662,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 53,
+    "success": true,
+    "latency_ms": 2.5613,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 54,
+    "success": true,
+    "latency_ms": 2.4214,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 55,
+    "success": true,
+    "latency_ms": 1.8458,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 56,
+    "success": true,
+    "latency_ms": 2.3284,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 57,
+    "success": true,
+    "latency_ms": 0.9667,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 58,
+    "success": true,
+    "latency_ms": 1.2817,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 59,
+    "success": true,
+    "latency_ms": 2.0838,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 60,
+    "success": true,
+    "latency_ms": 2.97,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 61,
+    "success": true,
+    "latency_ms": 2.7011,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 62,
+    "success": true,
+    "latency_ms": 1.9935,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 63,
+    "success": true,
+    "latency_ms": 1.3957,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 64,
+    "success": true,
+    "latency_ms": 1.6931,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 65,
+    "success": true,
+    "latency_ms": 2.7856,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 66,
+    "success": true,
+    "latency_ms": 2.6681,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 67,
+    "success": true,
+    "latency_ms": 2.8273,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 68,
+    "success": true,
+    "latency_ms": 2.5571,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 69,
+    "success": true,
+    "latency_ms": 2.4612,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 70,
+    "success": true,
+    "latency_ms": 2.2809,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 71,
+    "success": true,
+    "latency_ms": 2.9751,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 72,
+    "success": true,
+    "latency_ms": 1.7811,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 73,
+    "success": true,
+    "latency_ms": 1.8825,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 74,
+    "success": true,
+    "latency_ms": 2.2395,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 75,
+    "success": true,
+    "latency_ms": 3.0351,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 76,
+    "success": true,
+    "latency_ms": 4.256,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 77,
+    "success": true,
+    "latency_ms": 2.9289,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 78,
+    "success": true,
+    "latency_ms": 2.3435,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 79,
+    "success": true,
+    "latency_ms": 1.9573,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 80,
+    "success": true,
+    "latency_ms": 2.8106,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 81,
+    "success": true,
+    "latency_ms": 2.2695,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 82,
+    "success": true,
+    "latency_ms": 2.9821,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 83,
+    "success": true,
+    "latency_ms": 2.315,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 84,
+    "success": true,
+    "latency_ms": 4.0171,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 85,
+    "success": true,
+    "latency_ms": 2.8948,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 86,
+    "success": true,
+    "latency_ms": 2.9361,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 87,
+    "success": true,
+    "latency_ms": 2.2813,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 88,
+    "success": true,
+    "latency_ms": 2.1898,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 89,
+    "success": true,
+    "latency_ms": 2.1582,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 90,
+    "success": true,
+    "latency_ms": 2.6156,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 91,
+    "success": true,
+    "latency_ms": 1.8335,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 92,
+    "success": true,
+    "latency_ms": 1.849,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 93,
+    "success": true,
+    "latency_ms": 1.8577,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 94,
+    "success": true,
+    "latency_ms": 1.8719,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 95,
+    "success": true,
+    "latency_ms": 2.56,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 96,
+    "success": true,
+    "latency_ms": 2.4832,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 97,
+    "success": true,
+    "latency_ms": 2.0517,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 98,
+    "success": true,
+    "latency_ms": 2.1504,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 99,
+    "success": true,
+    "latency_ms": 1.2261,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "aggregation_degree",
+    "iteration": 100,
+    "success": true,
+    "latency_ms": 1.5037,
+    "records_found": 19898,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 1,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0879,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 2,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0367,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 3,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0372,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 4,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0452,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 5,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0042,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 6,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0358,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 7,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.047,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 8,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 9,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 11,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0181,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 12,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0395,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 13,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0333,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 14,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0431,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 15,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0412,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 16,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0384,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 17,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0364,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 18,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 19,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0452,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0442,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 21,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0496,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 22,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 23,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0533,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 24,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 25,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 26,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0432,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 27,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0659,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 28,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0541,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 29,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0004,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 31,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 32,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0483,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 33,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0432,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 34,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.055,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 35,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0579,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 36,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.053,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 37,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0524,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 38,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0512,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 39,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 41,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 42,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 43,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0483,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 44,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1267,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 45,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1025,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 46,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1143,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 47,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1217,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 48,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.2751,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 49,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0088,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1867,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 51,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0694,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 52,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0222,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 53,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.3076,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 54,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0909,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 55,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 56,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1518,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 57,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0042,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 58,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1017,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 59,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0591,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1088,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 61,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1014,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 62,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0577,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 63,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.2579,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 64,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0856,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 65,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0058,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 66,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0326,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 67,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1531,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 68,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0052,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 69,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.3125,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1543,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 71,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1073,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 72,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.083,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 73,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0352,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 74,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0436,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 75,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0515,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 76,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1734,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 77,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.2581,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 78,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.2404,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 79,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1187,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.096,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 81,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0506,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 82,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0609,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 83,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0023,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 84,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 85,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0658,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 86,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.044,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 87,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0357,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 88,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0024,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 89,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0476,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0607,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 91,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0723,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 92,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0397,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 93,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 94,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 95,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0396,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 96,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.1403,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 97,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0497,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 98,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0419,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 99,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0923,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_1threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0847,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 16,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0434,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 19,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.029,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 13,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 26,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0445,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 20,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0399,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0504,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0501,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 18,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0409,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 14,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0711,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 11,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 22,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0692,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 25,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0524,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.072,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0446,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0559,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 17,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0388,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 23,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 12,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0685,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0533,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 24,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0416,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0355,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 15,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.055,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0428,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 21,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0409,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0669,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 10,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0546,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 27,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.053,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 28,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0564,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 29,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0392,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 30,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 31,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0409,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 32,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 33,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0338,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 34,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 35,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0338,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 36,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0229,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 37,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0372,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 38,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0308,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 39,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0347,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0399,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0015,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.032,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.05,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0517,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0417,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0476,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 50,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 51,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0381,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 52,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 53,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0302,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 54,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0422,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 55,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0007,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 56,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0391,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 57,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0479,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 58,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0516,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 59,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0237,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 60,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0736,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 61,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0503,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 62,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0379,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 63,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0371,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 64,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0393,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 65,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0393,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 66,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 67,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0494,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 68,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0423,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 69,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 70,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 71,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0009,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 72,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0372,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 73,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 74,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 75,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.053,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 76,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0013,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 77,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0351,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 78,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0563,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 79,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0508,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0493,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0606,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0215,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0381,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0545,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0483,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0006,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0467,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 90,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0008,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 91,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.039,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 92,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.2369,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 93,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0525,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 94,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0022,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 95,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.042,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 96,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.001,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 97,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0506,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 98,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0017,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 99,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.041,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_10threads",
+    "iteration": 100,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0213,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 92,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.002,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 46,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0052,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 18,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.2237,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 67,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0508,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 59,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0423,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 43,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0539,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 40,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0709,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 32,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0701,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 57,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0688,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 53,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0348,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 99,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.0543,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 41,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0403,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 73,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0601,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 54,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.0266,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 1,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0706,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 89,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.1195,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 78,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.0706,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 3,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0767,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 26,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0031,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 42,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0032,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 88,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0482,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 65,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.0804,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 69,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.0507,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 13,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0121,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 97,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0408,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 85,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0024,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 29,
+    "thread_id": 29,
+    "success": true,
+    "latency_ms": 0.0445,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 49,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.1763,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 19,
+    "thread_id": 19,
+    "success": true,
+    "latency_ms": 0.011,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 80,
+    "thread_id": 0,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 12,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0523,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 52,
+    "thread_id": 12,
+    "success": true,
+    "latency_ms": 0.0773,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 8,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 7,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0049,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 47,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0019,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 79,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0837,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 55,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0056,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 96,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 84,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0514,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 62,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.0769,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 70,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.054,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 9,
+    "thread_id": 9,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 45,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.0541,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 56,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.0476,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 34,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0963,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 60,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0483,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 64,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0954,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 5,
+    "thread_id": 5,
+    "success": true,
+    "latency_ms": 0.1616,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 2,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.007,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 91,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0402,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 75,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.0743,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 39,
+    "thread_id": 39,
+    "success": true,
+    "latency_ms": 0.0873,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 98,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 38,
+    "thread_id": 38,
+    "success": true,
+    "latency_ms": 0.0699,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 6,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 87,
+    "thread_id": 7,
+    "success": true,
+    "latency_ms": 0.0517,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 94,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.055,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 31,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0016,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 61,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0028,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 66,
+    "thread_id": 26,
+    "success": true,
+    "latency_ms": 0.0535,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 36,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.0461,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 50,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.303,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 58,
+    "thread_id": 18,
+    "success": true,
+    "latency_ms": 0.0673,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 21,
+    "thread_id": 21,
+    "success": true,
+    "latency_ms": 0.0033,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 72,
+    "thread_id": 32,
+    "success": true,
+    "latency_ms": 0.0464,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 82,
+    "thread_id": 2,
+    "success": true,
+    "latency_ms": 0.0038,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 35,
+    "thread_id": 35,
+    "success": true,
+    "latency_ms": 0.0571,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 74,
+    "thread_id": 34,
+    "success": true,
+    "latency_ms": 0.0396,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 48,
+    "thread_id": 8,
+    "success": true,
+    "latency_ms": 0.0025,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 83,
+    "thread_id": 3,
+    "success": true,
+    "latency_ms": 0.0364,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 95,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.0509,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 23,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.0303,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 63,
+    "thread_id": 23,
+    "success": true,
+    "latency_ms": 0.0477,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 33,
+    "thread_id": 33,
+    "success": true,
+    "latency_ms": 0.0697,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 15,
+    "thread_id": 15,
+    "success": true,
+    "latency_ms": 0.005,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 81,
+    "thread_id": 1,
+    "success": true,
+    "latency_ms": 0.0012,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 16,
+    "thread_id": 16,
+    "success": true,
+    "latency_ms": 0.1602,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 86,
+    "thread_id": 6,
+    "success": true,
+    "latency_ms": 0.0011,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 93,
+    "thread_id": 13,
+    "success": true,
+    "latency_ms": 0.0575,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 77,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.0602,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 27,
+    "thread_id": 27,
+    "success": true,
+    "latency_ms": 0.0776,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 14,
+    "thread_id": 14,
+    "success": true,
+    "latency_ms": 0.1338,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 22,
+    "thread_id": 22,
+    "success": true,
+    "latency_ms": 0.0046,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 20,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.1333,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 44,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0385,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 37,
+    "thread_id": 37,
+    "success": true,
+    "latency_ms": 0.1308,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 24,
+    "thread_id": 24,
+    "success": true,
+    "latency_ms": 0.0705,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 71,
+    "thread_id": 31,
+    "success": true,
+    "latency_ms": 0.0631,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 51,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.0624,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 4,
+    "thread_id": 4,
+    "success": true,
+    "latency_ms": 0.0034,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 10,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0079,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 28,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.0037,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 90,
+    "thread_id": 10,
+    "success": true,
+    "latency_ms": 0.0557,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 68,
+    "thread_id": 28,
+    "success": true,
+    "latency_ms": 0.0461,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 30,
+    "thread_id": 30,
+    "success": true,
+    "latency_ms": 0.0018,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 11,
+    "thread_id": 11,
+    "success": true,
+    "latency_ms": 0.1348,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 17,
+    "thread_id": 17,
+    "success": true,
+    "latency_ms": 0.0102,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 25,
+    "thread_id": 25,
+    "success": true,
+    "latency_ms": 0.0985,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 76,
+    "thread_id": 36,
+    "success": true,
+    "latency_ms": 0.0526,
+    "error": null
+  },
+  {
+    "database": "falkordb",
+    "workload": "mixed_concurrency_40threads",
+    "iteration": 100,
+    "thread_id": 20,
+    "success": true,
+    "latency_ms": 0.0863,
+    "error": null
+  }
+]

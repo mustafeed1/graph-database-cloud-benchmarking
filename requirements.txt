@@ -1,0 +1,12 @@
+# Graph Database Cloud Benchmarking Framework Dependencies
+neo4j>=5.15.0
+redis>=5.0.1
+falkordb>=1.0.0
+python-arango>=7.8.0
+numpy>=1.26.0
+pandas>=2.1.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+psutil>=5.9.6
+tqdm>=4.66.1
+requests>=2.31.0
