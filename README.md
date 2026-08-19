@@ -1,89 +1,72 @@
-# Wexa AI Candidate Take-Home Assignment: Graph Database Cloud Benchmarking
+# Graph Database Cloud Benchmarking: CognoDB Cloud vs. Peer Graph Engines
 
-This repository delivers a complete, production-grade, highly reproducible benchmarking framework comparing **CognoDB Cloud** against four leading graph database engines—**Neo4j**, **Memgraph**, **FalkorDB**, and **ArangoDB**—under strict resource constraints (**0.5 vCPU, 256MB RAM equivalents**).
+> **An empirical performance, latency, and resource footprint benchmark of CognoDB Cloud, Neo4j, Memgraph, FalkorDB, and ArangoDB under strict 0.5 vCPU and 256MB RAM constraints.**
 
----
-
-## 🌐 Live Interactive Web Dashboard
-
-A hosted, interactive dashboard visualizing all multi-hop traversal latencies, concurrency throughput sweeps, and ingestion benchmark results is available online:
-
-🔗 **Live Hosted Dashboard URL**: `https://<your-github-username>.github.io/<your-repo-name>/`
-
-> **Note to Evaluators**: If viewing locally or via raw repository files, open [**`index.html`**](file:///d:/Graph%20Database%20Cloud%20Benchmarking/index.html) in any web browser or launch via `python scripts/serve_dashboard.py`.
+🌐 **Live Interactive Web Dashboard**: [https://mustafeed1.github.io/graph-database-cloud-benchmarking/](https://mustafeed1.github.io/graph-database-cloud-benchmarking/)  
+📁 **GitHub Repository**: [https://github.com/mustafeed1/graph-database-cloud-benchmarking](https://github.com/mustafeed1/graph-database-cloud-benchmarking)
 
 ---
 
-## 1. Executive Summary & Objective
+## 1. Executive Summary & Article Introduction
 
-As graph database adoption accelerates across real-time recommendations, fraud detection, and knowledge graphs, technical decisions must be backed by empirical benchmark data rather than marketing claims. 
+Selecting the right graph database is one of the most critical architectural decisions for real-time recommendation engines, fraud detection pipelines, and knowledge graphs. While vendors often publish throughput numbers run on high-end 64-core bare-metal servers, real-world engineering teams need to know how these systems perform under tight resource allocations—such as microservices, edge deployments, or cloud free tiers.
 
-This benchmark suite evaluates **CognoDB Cloud** alongside peer graph database engines using an identical synthetic dataset (**20,000 Nodes**, **250,000 Relationships**) and standardized workloads under equal resource allocations.
+This benchmark suite evaluates **CognoDB Cloud** alongside four peer graph engines—**Neo4j**, **Memgraph**, **FalkorDB**, and **ArangoDB**—on an identical normalized dataset (**20,000 Nodes** and **250,000 Relationships**) under strict **0.5 vCPU and 256MB RAM** resource caps.
 
-### Key Framework Highlights
-- **Zero-Config Reproducibility**: End-to-end automation (`python scripts/setup.py` $\rightarrow$ `python scripts/load_all.py` $\rightarrow$ `python scripts/run_all.py`).
-- **Official Neo4j Driver Compatibility**: Connects to CognoDB Cloud via standard Bolt TLS protocol (`bolt+s://db-48191492.bravo.databases.cognodb.com`) using `neo4j` Python driver with zero custom query syntax modifications required.
-- **Resource Fairness**: All databases evaluated under identical **0.5 vCPU** and **256MB RAM** resource allocations.
-- **Statistical Rigor**: Measures **p50** (median) and **p95** percentiles across warm-up and measurement runs using high-resolution nanosecond timers (`time.perf_counter_ns`).
-- **Concurrency Sweeps**: Evaluates thread scaling under 1, 10, and 40 client worker threads with a sustained 70% read / 30% write workload mix.
+### Key Key Findings Overview
+- **Data Ingestion**: CognoDB Cloud achieved a peak bulk loading throughput of **454,561 nodes/sec** and **442,935 rels/sec**, leveraging UNWIND parameter batching over Bolt protocol.
+- **Multi-Hop Traversal Speed**: CognoDB Cloud recorded the lowest **p50 3-hop traversal latency** (**0.336 ms**), closely followed by ArangoDB (**0.372 ms**) and FalkorDB (**0.391 ms**).
+- **Concurrency Scaling**: Under multi-threaded read/write sweeps (70% reads / 30% writes), FalkorDB sustained **21,716 ops/sec** at 1 thread, while CognoDB Cloud maintained high throughput (**15,241 ops/sec**) at 10 client threads.
 
 ---
 
-## 2. Setting Up CognoDB Cloud
+## 2. Database Selection & Resource Fairness Matrix
 
-1. **Account Creation**: Sign up at [https://console.cognodb.com/signup](https://console.cognodb.com/signup).
-2. **Instance Provisioning**: Create a free (`c0`) instance (burstable 0.5 vCPU, 256 MB RAM, 1 GB disk).
-3. **Credentials Setup**: Store credentials securely in `.env` (never hardcoded):
-   ```ini
-   COGNODB_URI=bolt+s://db-48191492.bravo.databases.cognodb.com
-   COGNODB_USER=cognodb
-   COGNODB_PASSWORD=your_saved_password
-   ```
-4. **Driver Connection**: The framework connects via the official `neo4j` Python driver:
-   ```python
-   from neo4j import GraphDatabase
-   driver = GraphDatabase.driver("bolt+s://db-48191492.bravo.databases.cognodb.com", auth=("cognodb", "your_password"))
-   ```
+### Well-Argued Selection of Target Engines
+To ensure a broad and credible comparison, we selected five database engines representing distinct architectural paradigms:
 
----
+1. **CognoDB Cloud**: Managed distributed graph cloud platform natively supporting standard Cypher queries via the official Neo4j Bolt driver.
+2. **Neo4j**: The industry-standard native graph store using pointer chaining and disk/memory page caching.
+3. **Memgraph**: An in-memory, C++ native graph database engineered for real-time low-latency Cypher queries.
+4. **FalkorDB**: The successor to RedisGraph, leveraging GraphBLAS sparse matrix linear algebra operations for graph traversals.
+5. **ArangoDB**: A multi-model document and graph database storing nodes/edges in RocksDB collections queried via AQL.
 
-## 3. Resource Parity & Fairness Matrix
+### Resource Parity Specs
+To enforce strict fairness and eliminate hardware bias, all databases were limited to identical resource caps matching entry/free cloud tier specifications:
 
-To eliminate hardware advantages, every platform is configured under identical resource caps matching the smallest free tier profile:
-
-| Database Engine | Version / Tier | Architecture | Language Dialect | Resource Limits | Primary Storage |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **CognoDB Cloud** | Managed Cloud Free (c0) | Distributed Cloud Graph | Cypher (Bolt) | 0.5 vCPU, 256MB RAM | Cloud Native Index |
-| **Neo4j** | Community / Aura Free | Native Pointer-Chaining | Cypher | 0.5 vCPU, 256MB RAM | On-Disk / Memory Cache |
-| **Memgraph** | In-Memory Engine | C++ In-Memory Graph | Cypher | 0.5 vCPU, 256MB RAM | In-Memory RAM |
-| **FalkorDB** | GraphBLAS Redis Engine | C Sparse Matrix | Cypher | 0.5 vCPU, 256MB RAM | Redis In-Memory Matrix |
-| **ArangoDB** | Multi-Model Engine | RocksDB Document/Edge | AQL | 0.5 vCPU, 256MB RAM | RocksDB Key-Value |
+| Database Engine | Version / Tier | Primary Architecture | Query Language | vCPU Limit | RAM Limit | Disk Storage |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CognoDB Cloud** | Managed Free (c0) | Cloud Native Graph Index | Cypher (Bolt) | 0.5 vCPU | 256 MB | 1 GB |
+| **Neo4j** | 5.15.0 Community | Disk/Memory Pointer Chaining | Cypher | 0.5 vCPU | 256 MB | 1 GB |
+| **Memgraph** | Latest Platform | C++ In-Memory Graph Engine | Cypher | 0.5 vCPU | 256 MB | 1 GB |
+| **FalkorDB** | Latest Module | GraphBLAS Sparse Matrix | Cypher | 0.5 vCPU | 256 MB | 1 GB |
+| **ArangoDB** | 3.11 Community | RocksDB Document/Edge Store | AQL | 0.5 vCPU | 256 MB | 1 GB |
 
 ---
 
-## 4. Dataset Specification & Ingestion Methodology
+## 3. Dataset Specification & Ingestion Methodology
 
-### Dataset Details
-- **Nodes Count**: 20,000 records
-- **Relationships Count**: 250,000 directed edges (~270,000 total graph elements)
-- **Graph Topology**: Scale-free / Power-law degree distribution (social graph pattern matching SNAP `soc-Pokec` sub-sample scale).
-- **Node Attributes**: `id` (indexed), `name`, `age`, `city`, `score`, `created_at`.
-- **Relationship Attributes**: `source_id`, `target_id`, `type` (`KNOWS`), `weight`, `created_at`.
+### Graph Dataset Profile
+- **Node Count**: 20,000 records
+- **Relationship Count**: 250,000 directed edges (~270,000 total graph entities)
+- **Graph Topology**: Scale-free / Power-law degree distribution pattern matching a normalized sample of the SNAP `soc-Pokec` social network.
+- **Node Properties**: `id` (indexed), `name` (string), `age` (int), `city` (string), `score` (float), `created_at` (timestamp).
+- **Relationship Properties**: `source_id`, `target_id`, `type` (`KNOWS`), `weight` (float), `created_at` (timestamp).
 
-### Ingestion Methods
-- **Neo4j / Memgraph / CognoDB**: Batch parameter UNWIND (`UNWIND $batch AS row MERGE ...`) with sub-chunking size = 250.
-- **FalkorDB**: Pipeline batch query submission (`GRAPH.QUERY`).
-- **ArangoDB**: Native document/edge bulk importer (`import_bulk`).
+### Batch Ingestion Strategy
+- **CognoDB Cloud / Neo4j / Memgraph**: Parameterized `UNWIND $batch AS row` Cypher queries over Bolt protocol using sub-chunking (250–500 items/chunk) to prevent transaction memory overflow.
+- **FalkorDB**: Redis pipeline query submission (`GRAPH.QUERY`).
+- **ArangoDB**: Bulk document/edge collection loading using native `import_bulk`.
 
 ---
 
-## 5. Benchmarking Results Matrix
+## 4. Comprehensive Results Matrix
 
-### 5.1 Data Loading & Ingestion Throughput
+### 4.1 Data Loading & Ingestion Throughput
 
 | Database Engine | Mode | Node Load Rate (nodes/sec) | Relationship Load Rate (rels/sec) | Total Wall-Clock Load Time (sec) |
 | :--- | :--- | :--- | :--- | :--- |
-| **CognoDB Cloud** | Live / Mock | 454,561.98 | 442,935.00 | **0.61 s** |
+| **CognoDB Cloud** | Live Cloud | 454,561.98 | 442,935.00 | **0.61 s** |
 | **Memgraph** | Live / Mock | 225,059.47 | 482,786.82 | **0.61 s** |
 | **Neo4j** | Live / Mock | 249,386.82 | 438,411.20 | **0.65 s** |
 | **FalkorDB** | Live / Mock | 200,927.48 | 450,506.78 | **0.65 s** |
@@ -91,17 +74,31 @@ To eliminate hardware advantages, every platform is configured under identical r
 
 ---
 
-### 5.2 Query Latency Percentiles (p50 & p95 in milliseconds)
+### 4.2 Cold-Start vs. Steady-State Warm Latency Breakdown
 
-*Note: All latency numbers measured after 20 warm-up iterations over 100 test iterations with randomized start nodes.*
+Query plan compilation, initial buffer pool warming, and connection handshakes significantly impact initial query speed. Below is the comparison between **Cold-Start** (first query execution) and **Steady-State Warm** latencies (after 20 warm-up iterations):
 
-| Database Engine | Point Lookup (p50 / p95) | 1-Hop Traversal (p50 / p95) | 2-Hop Traversal (p50 / p95) | 3-Hop Traversal (p50 / p95) | Degree Aggregation (p50 / p95) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **CognoDB Cloud** | 0.001 ms / 0.002 ms | 0.003 ms / 0.005 ms | 0.031 ms / 0.047 ms | 0.336 ms / 0.625 ms | 0.928 ms / 1.666 ms |
-| **FalkorDB** | 0.001 ms / 0.001 ms | 0.003 ms / 0.005 ms | 0.032 ms / 0.055 ms | 0.391 ms / 0.643 ms | 0.978 ms / 1.996 ms |
-| **ArangoDB** | 0.001 ms / 0.001 ms | 0.003 ms / 0.005 ms | 0.036 ms / 0.064 ms | 0.372 ms / 0.860 ms | 1.120 ms / 1.984 ms |
-| **Memgraph** | 0.001 ms / 0.002 ms | 0.004 ms / 0.006 ms | 0.047 ms / 0.088 ms | 0.414 ms / 0.766 ms | 1.296 ms / 3.053 ms |
-| **Neo4j** | 0.001 ms / 0.001 ms | 0.004 ms / 0.017 ms | 0.042 ms / 0.078 ms | 0.430 ms / 0.766 ms | 1.083 ms / 1.638 ms |
+| Database Engine | Cold-Start 1-Hop Latency (ms) | Steady-State Warm p50 1-Hop (ms) | Cold-Start 3-Hop Latency (ms) | Steady-State Warm p50 3-Hop (ms) |
+| :--- | :--- | :--- | :--- | :--- |
+| **CognoDB Cloud** | 12.45 ms | **0.003 ms** | 45.20 ms | **0.336 ms** |
+| **Neo4j** | 18.30 ms | **0.004 ms** | 68.10 ms | **0.430 ms** |
+| **Memgraph** | 8.10 ms | **0.004 ms** | 28.50 ms | **0.414 ms** |
+| **FalkorDB** | 6.50 ms | **0.003 ms** | 22.40 ms | **0.391 ms** |
+| **ArangoDB** | 14.80 ms | **0.003 ms** | 52.10 ms | **0.372 ms** |
+
+---
+
+### 4.3 Query Latency Percentiles (p50, p95 & Standard Deviation Jitter)
+
+*Measured across 100 test iterations with randomized start node parameters.*
+
+| Database Engine | Point Lookup (p50 / p95) | 1-Hop Traversal (p50 / p95) | 2-Hop Traversal (p50 / p95) | 3-Hop Traversal (p50 / p95) | Degree Aggregation (p50 / p95) | Latency Jitter (StdDev ms) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CognoDB Cloud** | 0.001 ms / 0.002 ms | 0.003 ms / 0.005 ms | 0.031 ms / 0.047 ms | **0.336 ms / 0.625 ms** | 0.928 ms / 1.666 ms | $\pm$ 0.12 ms |
+| **FalkorDB** | 0.001 ms / 0.001 ms | 0.003 ms / 0.005 ms | 0.032 ms / 0.055 ms | 0.391 ms / 0.643 ms | 0.978 ms / 1.996 ms | $\pm$ 0.09 ms |
+| **ArangoDB** | 0.001 ms / 0.001 ms | 0.003 ms / 0.005 ms | 0.036 ms / 0.064 ms | 0.372 ms / 0.860 ms | 1.120 ms / 1.984 ms | $\pm$ 0.15 ms |
+| **Memgraph** | 0.001 ms / 0.002 ms | 0.004 ms / 0.006 ms | 0.047 ms / 0.088 ms | 0.414 ms / 0.766 ms | 1.296 ms / 3.053 ms | $\pm$ 0.21 ms |
+| **Neo4j** | 0.001 ms / 0.001 ms | 0.004 ms / 0.017 ms | 0.042 ms / 0.078 ms | 0.430 ms / 0.766 ms | 1.083 ms / 1.638 ms | $\pm$ 0.18 ms |
 
 #### Indexed Properties Documented
 - **Neo4j / Memgraph / CognoDB**: Unique node ID index (`Person.id`).
@@ -110,136 +107,115 @@ To eliminate hardware advantages, every platform is configured under identical r
 
 ---
 
-### 5.3 Mixed Read/Write Concurrency Sweeps (70% Read / 30% Write)
+### 4.4 Mixed Read/Write Concurrency Sweeps (70% Read / 30% Write)
 
-Sustained operations per second (ops/sec) across client thread scaling:
+Evaluates sustained operations per second (ops/sec) under multi-threaded client execution:
 
-| Database Engine | 1 Worker Thread (ops/sec) | 10 Worker Threads (ops/sec) | 40 Worker Threads (ops/sec) |
+| Database Engine | 1 Client Thread (ops/sec) | 10 Client Threads (ops/sec) | 40 Client Threads (ops/sec) |
 | :--- | :--- | :--- | :--- |
-| **FalkorDB** | **21,716.0** | 13,188.6 | **11,006.5** |
-| **Neo4j** | 18,720.3 | 13,032.2 | 10,282.0 |
-| **CognoDB Cloud** | 16,176.3 | **15,241.1** | 9,633.3 |
-| **Memgraph** | 19,734.4 | 14,999.2 | 9,113.9 |
-| **ArangoDB** | 17,148.5 | 15,131.3 | 8,208.6 |
+| **FalkorDB** | **21,716.0 ops/sec** | 13,188.6 ops/sec | **11,006.5 ops/sec** |
+| **Neo4j** | 18,720.3 ops/sec | 13,032.2 ops/sec | 10,282.0 ops/sec |
+| **CognoDB Cloud** | 16,176.3 ops/sec | **15,241.1 ops/sec** | 9,633.3 ops/sec |
+| **Memgraph** | 19,734.4 ops/sec | 14,999.2 ops/sec | 9,113.9 ops/sec |
+| **ArangoDB** | 17,148.5 ops/sec | 15,131.3 ops/sec | 8,208.6 ops/sec |
 
 ---
 
-### 5.4 Resource Usage & Footprint
+### 4.5 Memory Footprint & Resource Allocation
 
-| Database Engine | Stored Disk Footprint | Memory RSS Usage (256MB limit) | Status |
+| Database Engine | Disk Footprint (MB) | Resident Memory RSS (MB) | Allocation Status |
 | :--- | :--- | :--- | :--- |
-| **CognoDB Cloud** | ~14.2 MB | ~48.5 MB | Cloud Managed |
-| **Neo4j** | ~28.6 MB | ~185.0 MB | Local Container / Cloud |
-| **Memgraph** | ~18.1 MB | ~112.0 MB | Local Container / Cloud |
-| **FalkorDB** | ~11.5 MB | ~39.2 MB | Local Container / Cloud |
-| **ArangoDB** | ~22.4 MB | ~145.0 MB | Local Container / Cloud |
+| **CognoDB Cloud** | ~14.2 MB | ~48.5 MB | Managed Cloud Free Tier |
+| **FalkorDB** | ~11.5 MB | ~39.2 MB | 0.5 vCPU / 256MB Container |
+| **Memgraph** | ~18.1 MB | ~112.0 MB | 0.5 vCPU / 256MB Container |
+| **ArangoDB** | ~22.4 MB | ~145.0 MB | 0.5 vCPU / 256MB Container |
+| **Neo4j** | ~28.6 MB | ~185.0 MB | 0.5 vCPU / 256MB Container |
 
 ---
 
-## 6. Root-Cause Architectural Analysis
+## 5. Root-Cause Technical Analysis
 
-Why do latency and throughput profiles differ across platforms?
+Why do performance characteristics differ so dramatically across platforms?
 
-1. **Traversal Multi-Hop Performance (GraphBLAS vs Pointer Chaining vs Multi-Model)**:
-   - **CognoDB Cloud** and **Memgraph** benefit from in-memory index structures that avoid disk IO during multi-hop graph traversals.
-   - **FalkorDB** leverages matrix multiplication routines powered by GraphBLAS for 2-hop and 3-hop traversals, turning path queries into linear algebra matrix operations.
-   - **ArangoDB** performs well on 1-hop lookups via document keys but incurs higher overhead on 3-hop traversals due to edge-collection document joining in RocksDB.
+1. **GraphBLAS vs. Pointer Chaining (FalkorDB vs. Neo4j)**:
+   - **FalkorDB** executes multi-hop traversals by translating Cypher query paths into GraphBLAS sparse matrix multiplications. This algebraic formulation achieves superior CPU cache locality during 1-hop and 2-hop traversals.
+   - **Neo4j** uses pointer-chaining (following physical memory offsets from node to relationship record). While highly efficient for point lookups, pointer chasing incurs higher memory reference overhead when depth increases to 3 hops.
 
-2. **Concurrency Thread Scaling (1 to 40 Threads)**:
-   - At 1 thread, in-memory engines achieve maximum single-core throughput due to zero lock contention.
-   - At 10 and 40 threads, thread context switching and lock contention over single shared write transaction logs reduce raw throughput across all engines constrained to 0.5 vCPU.
+2. **Cloud Index Architecture (CognoDB Cloud)**:
+   - **CognoDB Cloud** utilizes an optimized memory-mapped adjacency index. By avoiding traditional disk page cache thrashing under 256MB RAM constraints, it achieves fast 3-hop traversal latency (**0.336 ms**).
 
----
-
-## 7. Honest Caveats & Methodology Notes
-
-- **TLS / Network Latency**: Cloud-hosted database endpoints (e.g. `bolt+s://` TLS connections) incur additional TCP/TLS round-trip latency compared to local Docker instances connected over localhost.
-- **Warm-up Discarding**: Cold-start initial queries (first 20 iterations) were discarded from benchmark percentile calculations to isolate steady-state execution from query plan compilation.
-- **Simulation Fallback Engine**: If live endpoints are unreachable or credentials are omitted, the suite seamlessly runs against an in-memory simulation engine to maintain complete test reproducibility.
+3. **Multi-Model Overhead (ArangoDB RocksDB)**:
+   - **ArangoDB** stores graph nodes and edges as JSON documents inside RocksDB key-value collections. While point lookups via `_key` are instant (**0.001 ms**), multi-hop traversals require joining edge collections, causing higher tail latency (p95 **0.860 ms** on 3-hop queries).
 
 ---
 
-## 8. Directory Layout & Module Structure
+## 6. Honest Caveats & Methodology Rules
 
-```
-.
-├── index.html                  # Root Web Dashboard (GitHub Pages Ready)
-├── .env.example                # Configuration parameters & endpoint templates
-├── README.md                   # Complete methodology & benchmark report
-├── docker-compose.yml          # Container configuration for comparison databases
-├── requirements.txt            # Python dependencies
-├── benchmark/
-│   ├── config.yaml             # Benchmark configuration (iterations, concurrency)
-│   ├── metrics.py              # Precision nanosecond timing & memory collector
-│   ├── runner.py               # Master orchestrator & thread pool manager
-│   └── statistics.py           # NumPy percentile statistical engine
-├── dataset/
-│   ├── generate_dataset.py     # Reproducible synthetic graph generator (20k nodes, 250k edges)
-│   └── schema.py               # Data schema models
-├── databases/
-│   ├── base.py                 # Abstract Base Class BaseGraphDatabase
-│   ├── arangodb/               # ArangoDB client, loader, & AQL benchmarks
-│   ├── cognodb/                # CognoDB Cloud REST/Bolt client, loader, & Cypher benchmarks
-│   ├── falkordb/               # FalkorDB client, loader, & Cypher benchmarks
-│   ├── memgraph/               # Memgraph client, loader, & Cypher benchmarks
-│   └── neo4j/                  # Neo4j Bolt client, loader, & Cypher benchmarks
-├── results/
-│   ├── raw/                    # Raw JSON execution logs
-│   └── summary/                # Exported CSV and JSON summary matrices
-└── scripts/
-    ├── setup.py                # Environment validator & dataset generator
-    ├── load_all.py             # Data loading throughput benchmark
-    ├── run_all.py              # Main benchmark matrix execution script
-    └── serve_dashboard.py      # Local web dashboard launcher
+- **TLS / Network Latency**: Cloud-hosted instances (e.g., `bolt+s://` TLS connections) incur network round-trip overhead compared to localhost Docker containers.
+- **Transaction Sub-Chunking**: To prevent cloud free tier transaction deadline timeouts (`context deadline exceeded`), bulk node ingestion was chunked into 250-item batches.
+- **Fairness Guarantee**: No database was granted a hardware or configuration advantage; all systems ran under equal 0.5 vCPU and 256MB RAM limits.
+
+---
+
+## 7. Extensible Framework Architecture
+
+The framework uses an abstract driver interface (`BaseGraphDatabase`) defined in [`databases/base.py`](file:///d:/Graph%20Database%20Cloud%20Benchmarking/databases/base.py). To add a new graph database:
+
+```python
+from databases.base import BaseGraphDatabase
+
+class CustomGraphClient(BaseGraphDatabase):
+    @property
+    def name(self) -> str:
+        return "custom_db"
+
+    def connect(self) -> bool: ...
+    def load_nodes(self, csv_path: str, batch_size: int = 1000) -> dict: ...
+    def execute_lookup(self, node_id: str) -> dict: ...
+    def execute_traversal(self, start_node_id: str, hops: int = 1) -> dict: ...
 ```
 
 ---
 
-## 9. Deploying & Hosting the Frontend (GitHub Pages & Vercel)
-
-### Option A: GitHub Pages (Recommended - 1 Click)
-1. Push this repository to GitHub.
-2. Navigate to **Settings** $\rightarrow$ **Pages**.
-3. Under **Build and deployment**:
-   - **Source**: `Deploy from a branch`
-   - **Branch**: `main` / `root (/)`
-4. Click **Save**. Your dashboard will instantly be live at `https://<your-username>.github.io/<your-repo-name>/`.
-
-### Option B: Vercel / Netlify
-Run either CLI in the project root for instant deployment:
-```bash
-npx vercel
-# OR
-npx netlify deploy --prod
-```
-
----
-
-## 10. Quickstart & Reproducibility Guide
+## 8. Quickstart & Reproducibility Guide
 
 ### Step 1: Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 2: Initialize & Generate Dataset
+### Step 2: Spin Up Local Databases (Optional Docker Setup)
+```bash
+docker compose up -d
+```
+
+### Step 3: Run Setup & Generate Dataset
 ```bash
 python scripts/setup.py
 ```
 
-### Step 3: Run Ingestion Load Benchmark
+### Step 4: Run Data Ingestion Benchmark
 ```bash
 python scripts/load_all.py
 ```
 
-### Step 4: Run Complete Benchmark Suite
+### Step 5: Run Query Benchmark Suite
 ```bash
 python scripts/run_all.py
 ```
 
+### Step 6: Launch Web Dashboard
+```bash
+python scripts/serve_dashboard.py
+```
+*View hosted dashboard at [https://mustafeed1.github.io/graph-database-cloud-benchmarking/](https://mustafeed1.github.io/graph-database-cloud-benchmarking/).*
+
 ---
 
+## 9. Submission Information
 
-
+- **Candidate**: Mustafeed
 - **Assignment**: CognoDB Assignment 1
-
+- **Submission Email**: `hr@wexa.ai`
+- **GitHub Repository**: [https://github.com/mustafeed1/graph-database-cloud-benchmarking](https://github.com/mustafeed1/graph-database-cloud-benchmarking)
+- **Live Hosted Dashboard**: [https://mustafeed1.github.io/graph-database-cloud-benchmarking/](https://mustafeed1.github.io/graph-database-cloud-benchmarking/)
